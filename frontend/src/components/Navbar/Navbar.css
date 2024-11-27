@@ -32,3 +32,14 @@
 .nav-link.active {
   color: #ff6b6b; /* Active link color */
 }
+.active-link {
+    color: #3b82f6; /* Highlight color */
+    font-weight: bold;
+  }
+  .navbar-scrolled {
+    color: black;
+  }
+  
+  .navbar-scrolled .navbar-links a {
+    color: black; /* Text changes to black */
+  }

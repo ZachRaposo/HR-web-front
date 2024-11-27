@@ -1,19 +1,38 @@
-import React from 'react';
-import { Link, useLocation } from 'react-router-dom';
+import Reactm, {useState, useEffect} from 'react';
+import { Link } from 'react-scroll';
 import './Navbar.css';
 
 const Navbar = () => {
-  const location = useLocation(); // To detect active page
+  const [isScrolled, setIsScrolled] = useState(false);
+  
+  useEffect(() => {
+    const handleScroll = () => {
+      const currentScroll = window.scrollY;
+
+      // Check when to change the navbar's appearance
+      if (currentScroll > 100) {
+        setIsScrolled(true);  // Example breakpoint
+      } else {
+        setIsScrolled(false);
+      }
+    };
+    window.addEventListener('scroll', handleScroll);
+
+    return () => {
+      window.removeEventListener('scroll', handleScroll);
+    };
+  }, []);
 
   return (
-    <nav className="navbar">
+    <nav className={`navbar ${isScrolled ? 'navbar-scrolled' : ''}`}>
       <div className="navbar-container">
-        <Link className='nav-link'>LinHR
-        </Link>
         <Link to="/" className={`nav-link ${location.pathname === '/' ? 'active' : ''}`}>
-          Home
+          LinHR
         </Link>
-        <Link to="/services" className={`nav-link ${location.pathname === '/services' ? 'active' : ''}`}>
+        <Link to="insights" smooth={true} duration={500} activeClass="active-link" className={`nav-link ${location.pathname === '/insights' ? 'active' : ''}`}>
+          Insights
+        </Link>
+        <Link to="services" smooth={true} duration={500} className={`nav-link ${location.pathname === '/services' ? 'active' : ''}`}>
           Services
         </Link>
         <Link to="/contact" className={`nav-link ${location.pathname === '/contact' ? 'active' : ''}`}>
