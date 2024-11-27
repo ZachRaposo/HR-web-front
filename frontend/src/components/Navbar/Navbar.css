@@ -1,9 +1,34 @@
-/* Navbar.css */
 .navbar {
-    position: fixed;
-    top: 0;
-    width: 100%;
-    padding: 1rem 2rem;
-    background: transparent;
-    z-index: 1000;
-  }
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: transparent; /* Transparent to overlay content */
+  z-index: 100;
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: center;
+}
+
+.navbar-container {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  max-width: 1200px; /* Centered content */
+}
+
+.nav-link {
+  color: white; /* Default color */
+  font-size: 1.25rem;
+  text-decoration: none;
+  margin: 0 1rem;
+  transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+  color: #ff6b6b; /* Hover effect */
+}
+
+.nav-link.active {
+  color: #ff6b6b; /* Active link color */
+}

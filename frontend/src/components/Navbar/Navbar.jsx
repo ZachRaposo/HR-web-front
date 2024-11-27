@@ -1,18 +1,24 @@
 import React from 'react';
-import { Link } from 'react-router-dom';
+import { Link, useLocation } from 'react-router-dom';
 import './Navbar.css';
 
 const Navbar = () => {
+  const location = useLocation(); // To detect active page
+
   return (
-    <nav>
-      <div>
-        <h1>LinHR</h1>
-        <ul>
-          <li><Link to="/">Home</Link></li>
-          <li><Link to="/services">Services</Link></li>
-          <li><Link to="/careers">Careers</Link></li>
-          <li><Link to="/contact">Contact</Link></li>
-        </ul>
+    <nav className="navbar">
+      <div className="navbar-container">
+        <Link className='nav-link'>LinHR
+        </Link>
+        <Link to="/" className={`nav-link ${location.pathname === '/' ? 'active' : ''}`}>
+          Home
+        </Link>
+        <Link to="/services" className={`nav-link ${location.pathname === '/services' ? 'active' : ''}`}>
+          Services
+        </Link>
+        <Link to="/contact" className={`nav-link ${location.pathname === '/contact' ? 'active' : ''}`}>
+          Contact
+        </Link>
       </div>
     </nav>
   );

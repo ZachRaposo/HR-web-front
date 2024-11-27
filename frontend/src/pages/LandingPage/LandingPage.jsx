@@ -4,6 +4,7 @@ import ScrollMagic from 'scrollmagic';
 import 'scrollmagic/scrollmagic/uncompressed/plugins/debug.addIndicators'; // Ensure this shows debugging info
 import { gsap } from 'gsap';
 import './LandingPage.css';
+import Services from '../../components/Services/Services.jsx';
 
 const LandingPage = () => {
   const controller = useRef(null);
@@ -13,7 +14,7 @@ const LandingPage = () => {
 
     new ScrollMagic.Scene({
       triggerElement: '#services',
-      triggerHook: 0.9, // Adjusted to trigger earlier in the viewport
+      triggerHook: 0.5, // Adjusted to trigger earlier in the viewport
     })
       .setClassToggle('#services', 'visible') // Adds 'visible' class on enter
       .addIndicators({ name: 'Services Trigger' }) // Debugging
@@ -25,6 +26,20 @@ const LandingPage = () => {
         );
       })
       .addTo(controller.current);
+    new ScrollMagic.Scene({
+        triggerElement: '#insights',
+        triggerHook: 0.5,
+    })
+        .setClassToggle('#insights', 'visible')
+        .addIndicators({ name: 'Insights Trigger' })
+        .on('enter', () => {
+            gsap.fromTo(
+            '#insights h2',
+            { opacity: 0, y: 100 },
+            { opacity: 1, y: 0, duration: 1 }
+            );
+        })
+        .addTo(controller.current);
   }, []);
 
   return (
@@ -32,17 +47,21 @@ const LandingPage = () => {
       <Navbar />
       <div className="hero-section">
         <div className="hero-content">
-          <h1>Expand Globally with LinHR</h1>
-          <button>Get Started</button>
+            <p>HR Consulting</p>
+          <h1>Elevating HR Practices</h1>
+          <button>Explore More</button>
         </div>
         <div className="hero-image">
           <img src="https://via.placeholder.com/600x600" alt="Hero" />
         </div>
       </div>
 
+      <div id="insights" className='insights-section'>
+        <h2>Latest Insights</h2>
+      </div>
       {/* Services Section */}
       <div id="services" className="services-section">
-        <h2>Our Services</h2>
+        <Services />
       </div>
     </div>
   );
