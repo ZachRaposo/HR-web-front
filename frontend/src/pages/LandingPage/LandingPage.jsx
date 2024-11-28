@@ -5,12 +5,18 @@ import 'scrollmagic/scrollmagic/uncompressed/plugins/debug.addIndicators'; // En
 import { gsap } from 'gsap';
 import './LandingPage.css';
 import Services from '../../components/Services/Services.jsx';
+import Insights from '../../components/Insights/Insights.jsx';
+
 
 const LandingPage = () => {
   const controller = useRef(null);
+  const scenes = useRef([]); // Stores scenes to clean them up later
 
   useEffect(() => {
-    controller.current = new ScrollMagic.Controller();
+    console.log('Setting up ScrollMagic for Insights');
+    if (!controller.current) {
+        controller.current = new ScrollMagic.Controller();
+    }
 
     new ScrollMagic.Scene({
       triggerElement: '#services',
@@ -33,14 +39,17 @@ const LandingPage = () => {
         .setClassToggle('#insights', 'visible')
         .addIndicators({ name: 'Insights Trigger' })
         .on('enter', () => {
+            console.log('Insights section entered');
             gsap.fromTo(
-            '#insights h2',
-            { opacity: 0, y: 100 },
-            { opacity: 1, y: 0, duration: 1 }
+                '#insights h2',
+                { opacity: 0, y: 100 },
+                { opacity: 1, y: 0, duration: 1 },
             );
         })
         .addTo(controller.current);
+        
   }, []);
+  
 
   return (
     <div className="landing-page">
@@ -57,7 +66,7 @@ const LandingPage = () => {
       </div>
 
       <div id="insights" className='insights-section'>
-        <h2>Latest Insights</h2>
+        <Insights />
       </div>
       {/* Services Section */}
       <div id="services" className="services-section">

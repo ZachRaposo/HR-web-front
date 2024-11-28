@@ -20,7 +20,7 @@
     justify-content: center;
     align-items: flex-start;
     padding-left: 2rem;
-    background: linear-gradient(to right, #4c51bf, #667eea);
+    background: linear-gradient(to right, #2F85F0, #667eea);
     color: white;
   }
   
@@ -34,7 +34,7 @@
   .hero-content button {
     padding: 0.75rem 1.5rem;
     background: white;
-    color: #4c51bf;
+    color: #2F85F0;
     border-radius: 0.5rem;
     border: none;
     cursor: pointer;
@@ -58,7 +58,7 @@
   
   /* Services Section */
   /* LandingPage.css */
-  .services-section, .insights-section {
+  .services-section {
     background: #f7fafc;
     height: 100vh;
     display: flex;
@@ -67,8 +67,8 @@
     opacity: 0;
     transition: opacity 0.7s ease-in-out;
   }
-.insights-section {
-    background: #D0CBCB;
+    .insights-section {
+    background: #BDD9BF;
     height: 100vh;
     display: flex;
     justify-content: center;
