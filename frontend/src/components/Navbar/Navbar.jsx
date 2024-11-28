@@ -35,8 +35,8 @@ const Navbar = () => {
         <Link to="services" smooth={true} duration={500} className={`nav-link ${location.pathname === '/services' ? 'active' : ''}`}>
           Services
         </Link>
-        <Link to="/contact" className={`nav-link ${location.pathname === '/contact' ? 'active' : ''}`}>
-          Contact
+        <Link to="about-us" smooth={true} duration={500} className={`nav-link ${location.pathname === '/contact' ? 'active' : ''}`}>
+          About Us
         </Link>
       </div>
     </nav>
