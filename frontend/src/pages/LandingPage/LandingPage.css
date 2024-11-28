@@ -89,7 +89,70 @@
     font-size: 2.5rem;
     color: #0D1F22;
   }
+  .about-us-section {
+    padding: 3rem 10rem;
+    background-color: #f3f4f6;
+    text-align: center;
+    opacity: 0;
+    transition: opacity 0.7s ease-in-out;
+  }
   
+  .about-us-section.visible {
+    opacity: 1;
+  }
+  
+  .about-us-section h2 {
+    font-size: 2.5rem;
+    color: #2f85f0;
+  }
+  
+  .about-us-section p {
+    font-size: 1.2rem;
+    color: #333;
+    margin-top: 1rem;
+    line-height: 1.6;
+    align-items: center;
+  }
+  
+  /* Our Clients Section */
+  .our-clients-section {
+    padding: 3rem 10rem;
+    background-color: #f3f4f6;
+    text-align: center;
+  }
+  
+  .our-clients-section h3 {
+    font-size: 2rem;
+    color: #2f85f0;
+    margin-bottom: 1.5rem;
+  }
+  
+  .clients-logos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    gap: 5rem;
+    justify-items: center;
+    align-items: center;
+  }
+  
+  .clients-logos img {
+    max-width: 100%;
+    width: 150px;
+    aspect-ratio: 3/2;
+    object-fit: contain;
+    height: auto;
+    filter: grayscale(100%);
+
+    transform: scale(0); /* Initially set scale to 0 for pop-up animation */
+    transition: filter 0.3s ease;
+  }
+  
+  .clients-logos img:hover {
+    filter: grayscale(0%);
+    transform: scale(1.1);
+
+  }
+
   
   
   
