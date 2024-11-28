@@ -1,9 +1,17 @@
 import Reactm, {useState, useEffect} from 'react';
 import { Link } from 'react-scroll';
+import {FaGlobe} from 'react-icons/fa';
 import './Navbar.css';
 
 const Navbar = () => {
   const [isScrolled, setIsScrolled] = useState(false);
+  const [language, setLanguage] = useState('en');
+
+  const handleLanguageChange = (lang) =>{
+    setLanguage(lang);
+    //add text change functionality here
+    console.log(`Language changed to: ${lang}`);
+  }
   
   useEffect(() => {
     const handleScroll = () => {
@@ -39,6 +47,16 @@ const Navbar = () => {
           About Us
         </Link>
       </div>
+      <div className="language-selector">
+          <button className="language-button">
+            <FaGlobe size={24} />
+          </button>
+          <div className="language-dropdown">
+            <button onClick={() => handleLanguageChange('en')}>English</button>
+            <button onClick={() => handleLanguageChange('zh')}>Mandarin</button>
+            <button onClick={() => handleLanguageChange('fr')}>French</button>
+          </div>
+        </div>
     </nav>
   );
 };

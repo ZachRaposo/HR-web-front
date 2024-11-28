@@ -94,7 +94,7 @@ const LandingPage = () => {
           {
             opacity: 1,
             scale: 1,
-            duration: 0.5,
+            duration: 0.3,
             stagger: 0.2, // Each logo animates in sequence
             ease: 'back.out(1.7)', // Smooth popping effect
           }

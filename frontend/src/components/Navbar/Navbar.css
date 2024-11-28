@@ -43,3 +43,44 @@
   .navbar-scrolled .navbar-links a {
     color: black; /* Text changes to black */
   }
+
+  .language-selector {
+    position: relative;
+    display: inline-block;
+    transform: translateY(-5px);
+  }
+  
+  .language-button {
+    background: none;
+    border: none;
+    color: white;
+    cursor: pointer;
+    padding: 0.5rem;
+  }
+  
+  .language-dropdown {
+    display: none;
+    position: absolute;
+    right: 0;
+    background-color: white;
+    min-width: 120px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    z-index: 100;
+  }
+  
+  .language-dropdown button {
+    width: 100%;
+    padding: 0.5rem 1rem;
+    background: none;
+    border: none;
+    text-align: left;
+    cursor: pointer;
+  }
+  
+  .language-dropdown button:hover {
+    background-color: #f0f0f0;
+  }
+  
+  .language-selector:hover .language-dropdown {
+    display: block;
+  }
