@@ -16,8 +16,9 @@
     display: flex;
     flex-direction: column;
     justify-content: center;
-    align-items: flex-start;
-    padding-left: 2rem;
+    align-items: flex-end;
+
+    padding-right: 2rem;
     background: linear-gradient(to right, #2F85F0, #667eea);
     color: white;
   }
@@ -29,7 +30,7 @@
 
   }
   
-  .hero-content button {
+  .hero-content-button {
     padding: 0.75rem 1.5rem;
     background: white;
     color: #2F85F0;

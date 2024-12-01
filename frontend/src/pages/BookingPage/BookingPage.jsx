@@ -17,7 +17,7 @@ const BookingPage = () => {
 
   return (
     <div className="booking-page">
-      <button className="back-button" onClick={handleBackClick}>
+      <button className="back-button-booking" onClick={handleBackClick}>
         ← Back to Home
       </button>
       <h1>Booking: {serviceType} Plan</h1>

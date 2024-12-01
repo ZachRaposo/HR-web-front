@@ -4,6 +4,7 @@ import ScrollMagic from 'scrollmagic';
 import 'scrollmagic/scrollmagic/uncompressed/plugins/debug.addIndicators'; // Ensure this shows debugging info
 import { gsap } from 'gsap';
 import './LandingPage.css';
+import { Link } from 'react-scroll';
 import Services from '../../components/Services/Services.jsx';
 import Insights from '../../components/Insights/Insights.jsx';
 import HuaweiLogo from '../../assets/Huawei_Standard_logo.svg.png';
@@ -39,7 +40,7 @@ const LandingPage = () => {
       triggerHook: 0.5, // Adjusted to trigger earlier in the viewport
     })
       .setClassToggle('#services', 'visible') // Adds 'visible' class on enter
-      .addIndicators({ name: 'Services Trigger' }) // Debugging
+
       .on('enter', () => {
         gsap.fromTo(
           '#services h2',
@@ -55,7 +56,7 @@ const LandingPage = () => {
         triggerHook: 0.5,
     })
         .setClassToggle('#insights', 'visible')
-        .addIndicators({ name: 'Insights Trigger' })
+
         .on('enter', () => {
             console.log('Insights section entered');
             gsap.fromTo(
@@ -72,7 +73,7 @@ const LandingPage = () => {
       triggerHook: 0.5,
     })
       .setClassToggle('#about-us', 'visible')
-      .addIndicators({ name: 'About Us Trigger' })
+
       .on('enter', () => {
         gsap.fromTo(
           '#about-us h2',
@@ -100,7 +101,7 @@ const LandingPage = () => {
           }
         );
       })
-      .addIndicators({ name: 'Clients Trigger' })
+
       .addTo(controller.current);
         
   }, []);
@@ -113,7 +114,10 @@ const LandingPage = () => {
         <div className="hero-content">
             <p>HR Consulting</p>
           <h1>Elevating HR Practices</h1>
-          <button>Explore More</button>
+          <button><Link to="about-us" smooth={true} duration={500} className='hero-section-button'>
+            Explore More
+          </Link></button>
+
         </div>
         <div className="hero-image">
           <img src="https://via.placeholder.com/600x600" alt="Hero" />
@@ -130,10 +134,11 @@ const LandingPage = () => {
        {/* About Us Section */}
        <div id="about-us" className="about-us-section">
         <h2>About Us</h2>
+        <h4>Our Expertise</h4>
         <p>
-          Our company has been at the forefront of HR consulting for over a decade. We are
-          dedicated to providing innovative solutions that help businesses thrive by focusing on
-          people-first strategies and impactful employee engagement practices.
+          LinHR is a leading Canadian HR consulting firm with a proven track record of delivering top-notch HR services. Specializing in supporting Chinese SMEs, we offer a range of services
+          including talent searches, employment legislation guidance, organizational development strategies, and compensation management solutions. Our commitment to continuous improvement
+          ensures that we provide high-quality consulting services tailored to meet your HR needs.
         </p>
       </div>
       {/* Our Clients Section */}

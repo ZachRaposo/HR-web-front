@@ -5,8 +5,9 @@
   .booking-page h1{
     text-align: center;
   }
-  .back-button {
+  .back-button-booking {
     display: inline-block;
+    margin-top: 1rem;
     margin-bottom: 1rem;
     margin-left: 2rem;
     padding: 0.5rem 1rem;
@@ -20,14 +21,14 @@
     transition: background-color 0.3s ease, transform 0.2s ease-in-out;
   }
   
-  .back-button:hover {
+  .back-button-booking:hover {
     background-color: #225cad;
     background-color: #2f85f0;
     color: white;
     transform: scale(1.05);
   }
   
-  .back-button:focus {
+  .back-button-booking:focus {
     outline: none;
     box-shadow: 0 0 0 3px rgba(47, 133, 240, 0.4);
   }

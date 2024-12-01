@@ -44,9 +44,10 @@ const articles = [
             <img src={selectedArticle.imageUrl} alt={selectedArticle.title} className="article-detail-image" />
             <p>{selectedArticle.content}</p>
             <button className="back-button" onClick={handleBack}>
-              Back to Articles
+            ← Back to Articles
             </button>
           </div>
+          
         ) : (
           <div className="articles-list">
             {articles.map((article) => (
