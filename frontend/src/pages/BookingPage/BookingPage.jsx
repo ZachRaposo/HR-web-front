@@ -4,6 +4,7 @@ import { useLocation } from 'react-router-dom';
 import MeetingRequestForm from '../../components/MeetingRequestForm/MeetingREquestForm';
 import './BookingPage.css'
 import { useNavigate } from 'react-router-dom';
+import Footer from '../../components/Footer/Footer';
 
 const BookingPage = () => {
   const query = new URLSearchParams(useLocation().search);
@@ -23,6 +24,7 @@ const BookingPage = () => {
       <h1>Booking: {serviceType} Plan</h1>
       {/* Embed the Google Calendar booking component here */}
       <MeetingRequestForm />
+      <Footer />
     </div>
   );
 };

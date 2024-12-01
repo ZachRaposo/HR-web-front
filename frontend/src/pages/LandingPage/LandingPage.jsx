@@ -5,6 +5,7 @@ import 'scrollmagic/scrollmagic/uncompressed/plugins/debug.addIndicators'; // En
 import { gsap } from 'gsap';
 import './LandingPage.css';
 import { Link } from 'react-scroll';
+import Footer from '../../components/Footer/Footer.jsx';
 import Services from '../../components/Services/Services.jsx';
 import Insights from '../../components/Insights/Insights.jsx';
 import HuaweiLogo from '../../assets/Huawei_Standard_logo.svg.png';
@@ -141,29 +142,30 @@ const LandingPage = () => {
           ensures that we provide high-quality consulting services tailored to meet your HR needs.
         </p>
       </div>
-      {/* Our Clients Section */}
-      <div id='our-clients' className="our-clients-section">
-        <h3>Our Clients</h3>
-        <div className="clients-logos">
-           
-          <img src={HuaweiLogo} alt="Client 1" />
-          <img src={NxcloudLogo} alt="Client 2" />
-          <img src={PetawiseLogo} alt="Client 3" />
-          <img src={YealinkLogo} alt="Client 4" />
-          <img src={ChinamobileLogo} alt="Client 5" />
-          <img src={GreencityLogo} alt="Client 6" />
-          <img src={HaidilaoLogo} alt="Client 7" />
-          <img src={HikvisionLogo} alt="Client 8" />
-          <img src={HisenseLogo} alt="Client 9" />
-          <img src={RealmeLogo} alt="Client 10" />
-          <img src={WondershareLogo} alt="Client 11" />
-          <img src={AbcLogo} alt="Client 12" />
-          <img src={JycareLogo} alt="Client 13" />
-          <img src={CrmediconLogo} alt="Client 14" />
-          <img src={GeneseeqLogo} alt="Client 15" />
-          <img src={TopfarLogo} alt="Client 16" />
+        {/* Our Clients Section */}
+        <div id='our-clients' className="our-clients-section">
+          <h3>Our Clients</h3>
+          <div className="clients-logos">
+            
+            <img src={HuaweiLogo} alt="Client 1" />
+            <img src={NxcloudLogo} alt="Client 2" />
+            <img src={PetawiseLogo} alt="Client 3" />
+            <img src={YealinkLogo} alt="Client 4" />
+            <img src={ChinamobileLogo} alt="Client 5" />
+            <img src={GreencityLogo} alt="Client 6" />
+            <img src={HaidilaoLogo} alt="Client 7" />
+            <img src={HikvisionLogo} alt="Client 8" />
+            <img src={HisenseLogo} alt="Client 9" />
+            <img src={RealmeLogo} alt="Client 10" />
+            <img src={WondershareLogo} alt="Client 11" />
+            <img src={AbcLogo} alt="Client 12" />
+            <img src={JycareLogo} alt="Client 13" />
+            <img src={CrmediconLogo} alt="Client 14" />
+            <img src={GeneseeqLogo} alt="Client 15" />
+            <img src={TopfarLogo} alt="Client 16" />
+          </div>
         </div>
-        </div>
+        <Footer />
     </div>
   );
 };
