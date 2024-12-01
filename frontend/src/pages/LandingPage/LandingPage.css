@@ -1,7 +1,5 @@
 /* Base styling */
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+
 .landing-page {
     width: 100vw;
     height: 100vh;
