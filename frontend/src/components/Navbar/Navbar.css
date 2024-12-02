@@ -1,0 +1,100 @@
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: transparent; /* Transparent to overlay content */
+  z-index: 100;
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: center;
+}
+
+.navbar-container {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  max-width: 1200px; /* Centered content */
+}
+
+.nav-link {
+  color: white; /* Default color */
+  font-size: 1.25rem;
+  text-decoration: none;
+  margin: 0 1rem;
+  transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+  color: #ff6b6b; /* Hover effect */
+}
+
+.nav-link.active {
+  color: #ff6b6b; /* Active link color */
+}
+.active-link {
+    color: #3b82f6; /* Highlight color */
+    font-weight: bold;
+  }
+
+  .language-selector {
+    position: relative;
+    display: inline-block;
+    transform: translateY(-5px);
+  }
+  
+  .language-button {
+    background: none;
+    border: none;
+    color: white;
+    cursor: pointer;
+    padding: 0.5rem;
+  }
+  
+  .language-dropdown {
+    display: none;
+    position: absolute;
+    right: 0;
+    background-color: white;
+    min-width: 120px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    z-index: 100;
+  }
+  
+  .language-dropdown button {
+    width: 100%;
+    padding: 0.5rem 1rem;
+    background: none;
+    border: none;
+    text-align: left;
+    cursor: pointer;
+  }
+  
+  .language-dropdown button:hover {
+    background-color: #f0f0f0;
+  }
+  
+  .language-selector:hover .language-dropdown {
+    display: block;
+  }
+  .navbar.light .nav-link {
+    color: black;
+  }
+  .navbar.light .language-button {
+    color: black;
+  }
+  
+  /* Dark theme */
+  .navbar.dark .nav-link {
+    color: white;
+  }
+.navbar.light .nav-link:hover,
+.navbar.light .nav-link:active {
+  color: #2f85f0; /* Or any hover color you prefer */
+
+}
+
+.navbar.dark .nav-link:hover,
+.navbar.dark .nav-link:active {
+  color: #ff6b6b; /* Consistent hover color */
+}

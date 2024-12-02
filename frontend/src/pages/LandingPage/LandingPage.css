@@ -1,0 +1,155 @@
+/* Base styling */
+
+.landing-page {
+    width: 100vw;
+    height: 100vh;
+  }
+  
+  .hero-section {
+    display: flex;
+    height: 100vh;
+  }
+  
+  /* Left Side */
+  .hero-content {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-end;
+    border-right: 3px solid rgba(0, 0, 0, 0.2);;
+    padding-right: 2rem;
+    background: linear-gradient(to right, #2F85F0, #1C65B1);
+    color: white;
+  }
+  
+  .hero-content h1 {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+    margin-top: 1rem;
+
+  }
+  
+  .hero-content-button {
+    padding: 0.75rem 1.5rem;
+    background: white;
+    color: #2F85F0;
+    border-radius: 0.5rem;
+    border: none;
+    cursor: pointer;
+    margin-top: 1rem;
+  }
+  
+  .hero-content button:hover {
+    background: #e2e8f0;
+  }
+  
+  /* Right Side */
+  .hero-image {
+    width: 50%;
+  }
+  
+  .hero-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  
+  .services-section {
+    background: #f7fafc;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    transition: opacity 0.7s ease-in-out;
+  }
+    .insights-section {
+    background: #F0F4F8;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    transition: opacity 0.7s ease-in-out;
+  }
+  
+  .services-section.visible, .insights-section.visible {
+    opacity: 1;
+  }
+  .services-section h2 {
+    font-size: 2.5rem;
+    color: #0D1F22;
+  }
+  
+  .insights-section h2 {
+    font-size: 2.5rem;
+    color: #0D1F22;
+  }
+  .about-us-section {
+    padding: 3rem 10rem;
+    background-color: #f3f4f6;
+    text-align: center;
+    opacity: 0;
+    transition: opacity 0.7s ease-in-out;
+  }
+  
+  .about-us-section.visible {
+    opacity: 1;
+  }
+  
+  .about-us-section h2 {
+    font-size: 2.5rem;
+    color: #2f85f0;
+  }
+  
+  .about-us-section p {
+    font-size: 1.2rem;
+    color: #333;
+    margin-top: 1rem;
+    line-height: 1.6;
+    align-items: center;
+  }
+  
+  /* Our Clients Section */
+  .our-clients-section {
+    padding: 3rem 10rem;
+    background-color: #f3f4f6;
+    text-align: center;
+  }
+  
+  .our-clients-section h3 {
+    font-size: 2rem;
+    color: #2f85f0;
+    margin-bottom: 1.5rem;
+  }
+  
+  .clients-logos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    gap: 5rem;
+    justify-items: center;
+    align-items: center;
+  }
+  
+  .clients-logos img {
+    max-width: 100%;
+    width: 150px;
+    aspect-ratio: 3/2;
+    object-fit: contain;
+    height: auto;
+    filter: grayscale(100%);
+
+    transform: scale(0); /* Initially set scale to 0 for pop-up animation */
+    transition: filter 0.3s ease;
+  }
+  
+  .clients-logos img:hover {
+    filter: grayscale(0%);
+    transform: scale(1.1);
+
+  }
+
+  
+  
+  

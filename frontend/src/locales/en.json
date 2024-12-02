@@ -1,0 +1,85 @@
+{
+    "header": {
+        "insights": "Insights",
+      "about": "About Us",
+      "services": "Services"
+    },
+    "landingPage": {
+      "heading": "HR Consulting",
+      "title": "Elevating HR Practices",
+      "callToAction": "Explore More"
+    },
+    "aboutUs": {
+      "title": "About Us",
+      "heading": "Our Expertise",
+      "text": "LinHR is a leading Canadian HR consulting firm with a proven track record of delivering top-notch HR services. Specializing in supporting Chinese SMEs, we offer a range of services including talent searches, employment legislation guidance, organizational development strategies, and compensation management solutions. Our commitment to continuous improvement ensures that we provide high-quality consulting services tailored to meet your HR needs.",
+      "our-clients":"Our Clients"
+    },
+    "services": {
+      "title": "Services",
+      "button": "Book Now",
+      "service1": {
+        "name": "Basic Plan",
+        "price":"$100 / month",
+        "description": "Essential HR services and support."
+      },
+      "service2": {
+        "name": "Professional Plan",
+        "price":"$250 / month",
+        "description": "Advanced HR services and strategic consulting."
+      },
+      "service3": {
+        "name": "Premium Plan",
+        "price":"$500 / month",
+        "description": "Comprehensive HR solutions with dedicated support."
+      }
+    },
+    "articles": {
+      "title": "Insights",
+      "moreButton":"Read More",
+      "backButton":"Back to Articles",
+      "article1": {
+        "title": "The Future of HR in a Globalized World",
+        "summary": "Explore the trends shaping HR in global markets.",
+        "content": "In this article, we dive deep into how HR practices are evolving. Over the past decade, HR has transformed due to technology, changing workplace dynamics, and a greater focus on employee well-being. A major trend is the rise of people analytics, where companies use data to optimize talent management and performance. The shift to remote and hybrid work has also reshaped HR, requiring new strategies for communication and performance tracking. Additionally, HR is prioritizing employee experience, emphasizing mental health, work-life balance, and continuous learning. Diversity, equity, and inclusion (DEI) have become core to company culture, with HR focusing on creating diverse teams and equitable policies. In conclusion, the evolving role of HR is crucial for attracting talent, improving retention, and fostering a more inclusive, productive workplace."
+      },
+      "article2": {
+        "title": "Remote Work and Employee Engagement",
+        "summary": "Discover strategies for keeping remote teams motivated.",
+        "content": "Remote work has transformed how companies operate, requiring new approaches to management, communication, and productivity. With employees spread across various locations, businesses are adopting flexible work models, allowing teams to work from anywhere while maintaining collaboration. Technology plays a key role in this shift, with tools for video conferencing, project management, and real-time communication becoming essential. Companies are also focusing on employee well-being, offering support for mental health and work-life balance in a virtual environment. To maintain engagement and performance, leaders are embracing outcome-based rather than time-based management, trusting employees to deliver results rather than tracking hours. In conclusion, remote work is reshaping company culture and operations, pushing businesses to innovate in how they manage teams and support employees."
+      },
+      "article3": {
+        "title": "Diversity and Inclusion in the Modern Workplace",
+        "summary": "Understand the impact of D&I initiatives on company culture.",
+        "content": "Diversity and inclusion are no longer optional—they are essential to a thriving workplace. Companies are recognizing that diverse teams drive innovation, improve decision-making, and foster a positive company culture. HR is focusing on inclusive hiring practices, ensuring equal opportunities for all candidates, regardless of background. Training programs are also being implemented to address unconscious bias and promote respect for all employees. Additionally, creating a culture of belonging is key, where everyone feels valued and supported. Organizations that prioritize diversity and inclusion tend to see higher employee engagement, retention, and overall success. In conclusion, embracing diversity and inclusion is crucial for both employee satisfaction and business growth."
+      }
+    },
+    "booking": {
+      "title": "Schedule a Meeting",
+      "description": "Please enter your email, description of the meeting, and select a date & time for scheduling a meeting with us.",
+      "email": "Email",
+      "meetingDescription": "Description",
+      "dateTime": "Select Date and Time",
+      "submit": "Submit",
+      "success": "Your booking request has been sent. We will confirm your meeting soon!",
+      "error": "Something went wrong, please try again.",
+      "emailPlaceholder":"Enter your email",
+      "descriptionPlaceholder": "Describe your meeting",
+      "backButton": "Back to Home",
+      "booking":"Booking",
+      "plan":"Plan"
+    },
+    "footer": {
+      "email":"Email",
+      "phone":"Phone",
+      "contact": "Contact Us",
+      "socialMedia": "Follow Us",
+      "bottom": "LinHR. All Rights Reserved"
+    },
+    "languageSwitcher": {
+      "english": "English",
+      "french": "French",
+      "mandarin": "Mandarin"
+    }
+  }
+  
