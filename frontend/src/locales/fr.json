@@ -36,6 +36,8 @@
     },
     "articles": {
       "title": "Informations",
+      "moreButton":"En savoir plus",
+      "backButton":"Retour aux articles",
       "article1": {
         "title": "L'avenir des RH dans un monde globalisé",
         "summary": "Explorez les tendances qui façonnent les RH dans les marchés mondiaux.",
@@ -60,7 +62,12 @@
       "dateTime": "Sélectionner la date et l'heure",
       "submit": "Soumettre",
       "success": "Votre demande de réservation a été envoyée. Nous confirmerons bientôt votre réunion !",
-      "error": "Une erreur est survenue, veuillez réessayer."
+      "error": "Une erreur est survenue, veuillez réessayer.",
+      "emailPlaceholder":"Entrez votre email",
+      "descriptionPlaceholder": "Décrivez votre réunion",
+      "backButton": "Retour à la maison",
+      "booking":"Réservation",
+      "plan":"Plan"
     },
     "footer": {
       "email": "E-mail",

@@ -36,6 +36,8 @@
     },
     "articles": {
       "title": "见解",
+      "moreButton":"阅读更多",
+      "backButton":"返回文章",
       "article1": {
         "title": "全球化时代人力资源的未来",
         "summary": "探索塑造全球市场中人力资源的趋势。",
@@ -60,7 +62,12 @@
       "dateTime": "选择日期和时间",
       "submit": "提交",
       "success": "您的预定请求已发送。我们将尽快确认您的会议！",
-      "error": "发生错误，请重试。"
+      "error": "发生错误，请重试。",
+      "emailPlaceholder":"输入您的电子邮件",
+      "descriptionPlaceholder": "描述您的会议",
+      "backButton": "返回首页",
+      "booking":"预订",
+      "plan":"计划"
     },
     "footer": {
       "email": "电子邮件",

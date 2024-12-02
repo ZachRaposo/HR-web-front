@@ -53,7 +53,7 @@ const MeetingRequestForm = () => {
             value={email}
             onChange={(e) => setEmail(e.target.value)}
             required
-            placeholder="Enter your email"
+            placeholder={t('booking.emailPlaceholder')}
           />
           <label htmlFor="description">{t('booking.meetingDescription')}</label>
           <textarea
@@ -61,7 +61,7 @@ const MeetingRequestForm = () => {
             value={description}
             onChange={(e) => setDescription(e.target.value)}
             required
-            placeholder="Describe your meeting"
+            placeholder={t('booking.descriptionPlaceholder')}
           />
         </div>
 

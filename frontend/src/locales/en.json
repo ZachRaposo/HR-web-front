@@ -36,6 +36,8 @@
     },
     "articles": {
       "title": "Insights",
+      "moreButton":"Read More",
+      "backButton":"Back to Articles",
       "article1": {
         "title": "The Future of HR in a Globalized World",
         "summary": "Explore the trends shaping HR in global markets.",
@@ -60,7 +62,12 @@
       "dateTime": "Select Date and Time",
       "submit": "Submit",
       "success": "Your booking request has been sent. We will confirm your meeting soon!",
-      "error": "Something went wrong, please try again."
+      "error": "Something went wrong, please try again.",
+      "emailPlaceholder":"Enter your email",
+      "descriptionPlaceholder": "Describe your meeting",
+      "backButton": "Back to Home",
+      "booking":"Booking",
+      "plan":"Plan"
     },
     "footer": {
       "email":"Email",

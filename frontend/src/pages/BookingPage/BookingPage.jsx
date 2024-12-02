@@ -23,9 +23,9 @@ const BookingPage = () => {
   return (
     <div className="booking-page">
       <Navbar />
-      <h1>Booking: {serviceType} Plan</h1>
+      <h1>{t('booking.booking')}: {serviceType} {t('booking.plan')}</h1>
       <button className="back-button-booking" onClick={handleBackClick}>
-        ← Back to Home
+        ← {t('booking.backButton')}
       </button>
       <MeetingRequestForm />
       <Footer />
