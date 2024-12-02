@@ -17,7 +17,7 @@
     flex-direction: column;
     justify-content: center;
     align-items: flex-end;
-
+    border-right: 3px solid rgba(0, 0, 0, 0.2);;
     padding-right: 2rem;
     background: linear-gradient(to right, #2F85F0, #667eea);
     color: white;

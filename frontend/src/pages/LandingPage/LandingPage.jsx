@@ -5,6 +5,7 @@ import 'scrollmagic/scrollmagic/uncompressed/plugins/debug.addIndicators'; // En
 import { gsap } from 'gsap';
 import './LandingPage.css';
 import { Link } from 'react-scroll';
+import HeroImage from '../../assets/hero-image.jpg';
 import Footer from '../../components/Footer/Footer.jsx';
 import Services from '../../components/Services/Services.jsx';
 import Insights from '../../components/Insights/Insights.jsx';
@@ -121,7 +122,7 @@ const LandingPage = () => {
 
         </div>
         <div className="hero-image">
-          <img src="https://via.placeholder.com/600x600" alt="Hero" />
+          <img src={HeroImage} alt="Hero" />
         </div>
       </div>
 

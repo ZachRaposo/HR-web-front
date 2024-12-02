@@ -6,6 +6,7 @@
   
   .articles-list {
     display: flex;
+
     flex-wrap: wrap;
     gap: 1rem;
   }
@@ -35,7 +36,12 @@
     border-radius: 5px;
     cursor: pointer;
   }
-  
+  .article-card img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 3.5 / 2; /* Enforces a 2:1 ratio (300x150) */
+    display: block;
+  }
   .article-card button:hover {
     background-color: #0056b3;
   }
@@ -45,6 +51,8 @@
     background: white;
     border-radius: 8px;
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    max-width: 800px;
+    max-height: 600px;
   }
   
   .back-button {
@@ -63,4 +71,11 @@
   h2 {
     font-size: 2.5rem;
     color: #0D1F22;
+  }
+  .article-detail img{
+    width: 100%;
+    height: 200px;
+    aspect-ratio: 3/2;
+    object-fit: cover;
+    border-radius: 8px;
   }
