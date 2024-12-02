@@ -50,7 +50,7 @@ import { useTranslation } from 'react-i18next';
             <img src={selectedArticle.imageUrl} alt={selectedArticle.title} className="article-image" />
             <p>{selectedArticle.content}</p>
             <button className="back-button" onClick={handleBack}>
-            ← Back to Articles
+            ← {t('articles.backButton')}
             </button>
           </div>
           
@@ -62,7 +62,7 @@ import { useTranslation } from 'react-i18next';
                 <h3>{article.title}</h3>
                 <p>{article.summary}</p>
                 <button onClick={() => handleReadMore(article.id)}>
-                  Read More
+                  {t('articles.moreButton')}
                 </button>
               </div>
             ))}

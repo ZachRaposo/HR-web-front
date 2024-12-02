@@ -25,7 +25,7 @@ const BookingPage = () => {
   return (
     <div className="booking-page">
       <Navbar theme={theme} />
-      <h1>{t('booking.booking')}: {serviceType} {t('booking.plan')}</h1>
+      <h1>{t('booking.booking')}: {serviceType[0].toUpperCase()}{serviceType.slice(1)} {t('booking.plan')}</h1>
       <button className="back-button-booking" onClick={handleBackClick}>
         ← {t('booking.backButton')}
       </button>
