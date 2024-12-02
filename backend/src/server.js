@@ -14,8 +14,8 @@ const port = 3000;
 const transporter = nodemailer.createTransport({
   service: 'Gmail',
   auth: {
-    user: 'EMAIL',     // Your email address
-    pass: 'EMAIL_PASSWORD',        // Your password
+    user: 'h81004304@gmail.com',     // Your email address
+    pass: 'hmqrfqpgwvvbeijr',        // Your password
   },
 });
 
@@ -25,7 +25,7 @@ app.post('/send-meeting-request', (req, res) => {
 
   const mailOptions = {
     from: email,                     // Sender's email (client's input)
-    to: 'email@business.com',      // Your business email address
+    to: 'xyhjobs@gmail.com',      // Your business email address
     subject: 'New Meeting Request',  // Email subject
     text: `Meeting Request Details:\n\nEmail: ${email}\nDescription: ${description}\nDate: ${date}`, // Email body
   };
