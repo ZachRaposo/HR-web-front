@@ -5,10 +5,14 @@ import MeetingRequestForm from '../../components/MeetingRequestForm/MeetingREque
 import './BookingPage.css'
 import { useNavigate } from 'react-router-dom';
 import Footer from '../../components/Footer/Footer';
+import { useTranslation } from 'react-i18next';
+import Navbar from '../../components/Navbar/Navbar';
 
 const BookingPage = () => {
   const query = new URLSearchParams(useLocation().search);
   const serviceType = query.get('service');
+  const {t} = useTranslation();
+
 
   const navigate = useNavigate();
 
@@ -18,11 +22,11 @@ const BookingPage = () => {
 
   return (
     <div className="booking-page">
+      <Navbar />
+      <h1>Booking: {serviceType} Plan</h1>
       <button className="back-button-booking" onClick={handleBackClick}>
         ← Back to Home
       </button>
-      <h1>Booking: {serviceType} Plan</h1>
-      {/* Embed the Google Calendar booking component here */}
       <MeetingRequestForm />
       <Footer />
     </div>

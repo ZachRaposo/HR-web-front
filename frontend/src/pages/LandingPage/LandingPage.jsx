@@ -25,10 +25,14 @@ import JycareLogo from '../../assets/jycare_logo.png';
 import CrmediconLogo from '../../assets/crmedicon_logo.png';
 import GeneseeqLogo from '../../assets/geneseeq_logo.png';
 import TopfarLogo from '../../assets/topfar_logo.png';
+import { useTranslation } from 'react-i18next';
 
 const LandingPage = () => {
   const controller = useRef(null);
-  const scenes = useRef([]); // Stores scenes to clean them up later
+  const scenes = useRef([]); 
+  const {t} = useTranslation();
+
+
 
   useEffect(() => {
     console.log('Setting up ScrollMagic for Insights');
@@ -39,9 +43,9 @@ const LandingPage = () => {
     //Services popup animation
     new ScrollMagic.Scene({
       triggerElement: '#services',
-      triggerHook: 0.5, // Adjusted to trigger earlier in the viewport
+      triggerHook: 0.5, 
     })
-      .setClassToggle('#services', 'visible') // Adds 'visible' class on enter
+      .setClassToggle('#services', 'visible')
 
       .on('enter', () => {
         gsap.fromTo(
@@ -114,10 +118,10 @@ const LandingPage = () => {
       <Navbar />
       <div className="hero-section">
         <div className="hero-content">
-            <p>HR Consulting</p>
-          <h1>Elevating HR Practices</h1>
+            <p>{t('landingPage.heading')}</p>
+          <h1>{t('landingPage.title')}</h1>
           <button><Link to="about-us" smooth={true} duration={500} className='hero-section-button'>
-            Explore More
+          {t('landingPage.callToAction')}
           </Link></button>
 
         </div>
@@ -135,17 +139,15 @@ const LandingPage = () => {
       </div>
        {/* About Us Section */}
        <div id="about-us" className="about-us-section">
-        <h2>About Us</h2>
-        <h4>Our Expertise</h4>
+        <h2>{t('aboutUs.title')}</h2>
+        <h4>{t('aboutUs.heading')}</h4>
         <p>
-          LinHR is a leading Canadian HR consulting firm with a proven track record of delivering top-notch HR services. Specializing in supporting Chinese SMEs, we offer a range of services
-          including talent searches, employment legislation guidance, organizational development strategies, and compensation management solutions. Our commitment to continuous improvement
-          ensures that we provide high-quality consulting services tailored to meet your HR needs.
+        {t('aboutUs.text')}
         </p>
       </div>
         {/* Our Clients Section */}
         <div id='our-clients' className="our-clients-section">
-          <h3>Our Clients</h3>
+          <h3>{t('aboutUs.our-clients')}</h3>
           <div className="clients-logos">
             
             <img src={HuaweiLogo} alt="Client 1" />

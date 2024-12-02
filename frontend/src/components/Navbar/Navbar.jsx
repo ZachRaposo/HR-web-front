@@ -1,17 +1,20 @@
-import Reactm, {useState, useEffect} from 'react';
+import React, {useState, useEffect} from 'react';
 import { Link } from 'react-scroll';
 import {FaGlobe} from 'react-icons/fa';
 import './Navbar.css';
+import { useTranslation } from 'react-i18next';
+
 
 const Navbar = () => {
   const [isScrolled, setIsScrolled] = useState(false);
-  const [language, setLanguage] = useState('en');
+  const {i18n} = useTranslation();
+  const {t} = useTranslation();
 
   const handleLanguageChange = (lang) =>{
-    setLanguage(lang);
+    i18n.changeLanguage(lang);
     //add text change functionality here
     console.log(`Language changed to: ${lang}`);
-  }
+  };
   
   useEffect(() => {
     const handleScroll = () => {
@@ -38,13 +41,13 @@ const Navbar = () => {
           LinHR
         </Link>
         <Link to="insights" smooth={true} duration={500} activeClass="active-link" className={`nav-link ${location.pathname === '/insights' ? 'active' : ''}`}>
-          Insights
+          {t('header.insights')}
         </Link>
         <Link to="services" smooth={true} duration={500} className={`nav-link ${location.pathname === '/services' ? 'active' : ''}`}>
-          Services
+        {t('header.services')}
         </Link>
         <Link to="about-us" smooth={true} duration={500} className={`nav-link ${location.pathname === '/contact' ? 'active' : ''}`}>
-          About Us
+        {t('header.about')}
         </Link>
       </div>
       <div className="language-selector">
@@ -52,9 +55,9 @@ const Navbar = () => {
             <FaGlobe size={24} />
           </button>
           <div className="language-dropdown">
-            <button onClick={() => handleLanguageChange('en')}>English</button>
-            <button onClick={() => handleLanguageChange('zh')}>Mandarin</button>
-            <button onClick={() => handleLanguageChange('fr')}>French</button>
+            <button onClick={() => handleLanguageChange('en')}>{t('languageSwitcher.english')}</button>
+            <button onClick={() => handleLanguageChange('zh')}>{t('languageSwitcher.mandarin')}</button>
+            <button onClick={() => handleLanguageChange('fr')}>{t('languageSwitcher.french')}</button>
           </div>
         </div>
     </nav>

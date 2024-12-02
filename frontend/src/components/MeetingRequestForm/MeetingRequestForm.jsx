@@ -3,11 +3,13 @@ import DatePicker from 'react-datepicker';
 import 'react-datepicker/dist/react-datepicker.css';
 import emailjs from 'emailjs-com';
 import './MeetingRequestForm.css';
+import { useTranslation } from 'react-i18next';
 
 const MeetingRequestForm = () => {
   const [email, setEmail] = useState('');
   const [description, setDescription] = useState('');
   const [selectedDate, setSelectedDate] = useState(new Date());
+  const {t} = useTranslation();
 
   const handleSubmit = (e) => {
     e.preventDefault();
@@ -41,10 +43,10 @@ const MeetingRequestForm = () => {
 
   return (
     <div className="meeting-request-form">
-      <h2>Schedule a Meeting</h2>
+      <h2>{t('booking.title')}</h2>
       <form onSubmit={handleSubmit} className="meeting-form">
         <div className="form-left">
-          <label htmlFor="email">Email</label>
+          <label htmlFor="email">{t('booking.email')}</label>
           <input
             type="email"
             id="email"
@@ -53,7 +55,7 @@ const MeetingRequestForm = () => {
             required
             placeholder="Enter your email"
           />
-          <label htmlFor="description">Description</label>
+          <label htmlFor="description">{t('booking.meetingDescription')}</label>
           <textarea
             id="description"
             value={description}
@@ -64,7 +66,7 @@ const MeetingRequestForm = () => {
         </div>
 
         <div className="form-right">
-          <label htmlFor="date">Select Date and Time</label>
+          <label htmlFor="date">{t('booking.dateTime')}</label>
           <DatePicker
             selected={selectedDate}
             onChange={(date) => setSelectedDate(date)}
@@ -75,7 +77,7 @@ const MeetingRequestForm = () => {
         </div>
 
         <button type="submit" className="submit-btn">
-          Submit
+        {t('booking.submit')}
         </button>
       </form>
 

@@ -1,0 +1,78 @@
+{
+    "header": {
+      "insights": "Informations",
+      "about": "À propos de nous",
+      "services": "Services"
+    },
+    "landingPage": {
+      "heading": "Consultation RH",
+      "title": "Élever les pratiques RH",
+      "callToAction": "Explorer davantage"
+    },
+    "aboutUs": {
+      "title": "À propos de nous",
+      "heading": "Notre expertise",
+      "text": "LinHR est un cabinet de conseil RH canadien de premier plan, avec une expérience avérée dans la fourniture de services RH de qualité. Spécialisé dans le soutien aux PME chinoises, nous proposons une gamme de services, notamment la recherche de talents, des conseils sur la législation du travail, des stratégies de développement organisationnel et des solutions de gestion de la rémunération. Notre engagement envers l'amélioration continue nous permet de fournir des services de conseil de haute qualité, adaptés à vos besoins RH.",
+      "our-clients": "Nos clients"
+    },
+    "services": {
+      "title": "Services",
+      "button": "Réservez maintenant",
+      "service1": {
+        "name": "Plan de base",
+        "price": "$100 / mois",
+        "description": "Services et soutien RH essentiels."
+      },
+      "service2": {
+        "name": "Plan professionnel",
+        "price": "$250 / mois",
+        "description": "Services RH avancés et conseil stratégique."
+      },
+      "service3": {
+        "name": "Plan premium",
+        "price": "$500 / mois",
+        "description": "Solutions RH complètes avec support dédié."
+      }
+    },
+    "articles": {
+      "title": "Informations",
+      "article1": {
+        "title": "L'avenir des RH dans un monde globalisé",
+        "summary": "Explorez les tendances qui façonnent les RH dans les marchés mondiaux.",
+        "content": "Dans cet article, nous explorons en profondeur l'évolution des pratiques RH. Au cours de la dernière décennie, les RH ont évolué grâce à la technologie, aux dynamiques changeantes du lieu de travail et à un plus grand accent sur le bien-être des employés. Une tendance majeure est la montée des analyses des personnes, où les entreprises utilisent les données pour optimiser la gestion des talents et la performance. Le passage au travail à distance et hybride a également redéfini les RH, nécessitant de nouvelles stratégies de communication et de suivi de la performance. De plus, les RH privilégient l'expérience des employés, mettant l'accent sur la santé mentale, l'équilibre travail-vie personnelle et l'apprentissage continu. La diversité, l'équité et l'inclusion (DEI) sont devenues des valeurs fondamentales de la culture d'entreprise, avec les RH se concentrant sur la création d'équipes diversifiées et de politiques équitables. En conclusion, l'évolution du rôle des RH est cruciale pour attirer les talents, améliorer la rétention et favoriser un environnement de travail inclusif et productif."
+      },
+      "article2": {
+        "title": "Travail à distance et engagement des employés",
+        "summary": "Découvrez des stratégies pour maintenir la motivation des équipes à distance.",
+        "content": "Le travail à distance a transformé la façon dont les entreprises fonctionnent, nécessitant de nouvelles approches en matière de gestion, de communication et de productivité. Avec des employés répartis sur divers sites, les entreprises adoptent des modèles de travail flexibles, permettant aux équipes de travailler de n'importe où tout en maintenant la collaboration. La technologie joue un rôle clé dans cette transformation, avec des outils pour les visioconférences, la gestion de projets et la communication en temps réel devenant essentiels. Les entreprises se concentrent également sur le bien-être des employés, offrant un soutien en matière de santé mentale et d'équilibre travail-vie personnelle dans un environnement virtuel. Pour maintenir l'engagement et la performance, les dirigeants adoptent une gestion basée sur les résultats plutôt que sur le temps, faisant confiance aux employés pour livrer des résultats plutôt que de suivre les heures. En conclusion, le travail à distance redéfinit la culture et les opérations des entreprises, poussant les entreprises à innover dans la gestion des équipes et le soutien aux employés."
+      },
+      "article3": {
+        "title": "Diversité et inclusion dans le milieu de travail moderne",
+        "summary": "Comprenez l'impact des initiatives D&I sur la culture de l'entreprise.",
+        "content": "La diversité et l'inclusion ne sont plus optionnelles – elles sont essentielles à un milieu de travail prospère. Les entreprises reconnaissent que des équipes diversifiées stimulent l'innovation, améliorent la prise de décision et favorisent une culture d'entreprise positive. Les RH se concentrent sur des pratiques de recrutement inclusives, garantissant des opportunités égales pour tous les candidats, quel que soit leur parcours. Des programmes de formation sont également mis en place pour traiter les biais inconscients et promouvoir le respect de tous les employés. De plus, la création d'une culture d'appartenance est essentielle, où chacun se sent valorisé et soutenu. Les organisations qui privilégient la diversité et l'inclusion constatent une meilleure engagement des employés, une meilleure rétention et un plus grand succès global. En conclusion, adopter la diversité et l'inclusion est crucial pour la satisfaction des employés et la croissance de l'entreprise."
+      }
+    },
+    "booking": {
+      "title": "Planifier une réunion",
+      "description": "Veuillez entrer votre e-mail, la description de la réunion et sélectionner une date et une heure pour planifier une réunion avec nous.",
+      "email": "E-mail",
+      "meetingDescription": "Description",
+      "dateTime": "Sélectionner la date et l'heure",
+      "submit": "Soumettre",
+      "success": "Votre demande de réservation a été envoyée. Nous confirmerons bientôt votre réunion !",
+      "error": "Une erreur est survenue, veuillez réessayer."
+    },
+    "footer": {
+      "email": "E-mail",
+      "phone": "Téléphone",
+      "contact": "Contactez-nous",
+      "socialMedia": "Suivez-nous",
+      "bottom": "LinHR. Tous droits réservés"
+    },
+    "languageSwitcher": {
+      "english": "Anglais",
+      "french": "Français",
+      "mandarin": "Chinois"
+    }
+  }
+  
