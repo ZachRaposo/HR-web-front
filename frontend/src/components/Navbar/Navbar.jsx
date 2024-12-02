@@ -3,9 +3,11 @@ import { Link } from 'react-scroll';
 import {FaGlobe} from 'react-icons/fa';
 import './Navbar.css';
 import { useTranslation } from 'react-i18next';
+import ColourChange from '../colourChange/colourChange';
 
 
-const Navbar = () => {
+const Navbar = ({theme}) => {
+  ColourChange();
   const [isScrolled, setIsScrolled] = useState(false);
   const {i18n} = useTranslation();
   const {t} = useTranslation();
@@ -35,18 +37,18 @@ const Navbar = () => {
   }, []);
 
   return (
-    <nav className={`navbar ${isScrolled ? 'navbar-scrolled' : ''}`}>
+    <nav className={`navbar ${theme}`}>
       <div className="navbar-container">
-        <Link to="/" className={`nav-link ${location.pathname === '/' ? 'active' : ''}`}>
+        <Link to="/" className={`nav-link`}>
           LinHR
         </Link>
-        <Link to="insights" smooth={true} duration={500} activeClass="active-link" className={`nav-link ${location.pathname === '/insights' ? 'active' : ''}`}>
+        <Link to="insights" smooth={true} duration={500} activeClass="active-link" className={`nav-link`}>
           {t('header.insights')}
         </Link>
-        <Link to="services" smooth={true} duration={500} className={`nav-link ${location.pathname === '/services' ? 'active' : ''}`}>
+        <Link to="services" smooth={true} duration={500} className={`nav-link`}>
         {t('header.services')}
         </Link>
-        <Link to="about-us" smooth={true} duration={500} className={`nav-link ${location.pathname === '/contact' ? 'active' : ''}`}>
+        <Link to="about-us" smooth={true} duration={500} className={`nav-link`}>
         {t('header.about')}
         </Link>
       </div>

@@ -26,11 +26,13 @@ import CrmediconLogo from '../../assets/crmedicon_logo.png';
 import GeneseeqLogo from '../../assets/geneseeq_logo.png';
 import TopfarLogo from '../../assets/topfar_logo.png';
 import { useTranslation } from 'react-i18next';
+import ColourChange from '../../components/colourChange/colourChange.jsx';
 
 const LandingPage = () => {
   const controller = useRef(null);
   const scenes = useRef([]); 
   const {t} = useTranslation();
+  const theme = ColourChange();
 
 
 
@@ -115,8 +117,8 @@ const LandingPage = () => {
 
   return (
     <div className="landing-page">
-      <Navbar />
-      <div className="hero-section">
+      <Navbar theme={theme} />
+      <div className="hero-section" data-theme='dark'>
         <div className="hero-content">
             <p>{t('landingPage.heading')}</p>
           <h1>{t('landingPage.title')}</h1>
@@ -130,15 +132,15 @@ const LandingPage = () => {
         </div>
       </div>
 
-      <div id="insights" className='insights-section'>
+      <div id="insights" className='insights-section' data-theme="light">
         <Insights />
       </div>
       {/* Services Section */}
-      <div id="services" className="services-section">
+      <div id="services" className="services-section" data-theme="light">
         <Services />
       </div>
        {/* About Us Section */}
-       <div id="about-us" className="about-us-section">
+       <div id="about-us" className="about-us-section" data-theme="light">
         <h2>{t('aboutUs.title')}</h2>
         <h4>{t('aboutUs.heading')}</h4>
         <p>
@@ -146,7 +148,7 @@ const LandingPage = () => {
         </p>
       </div>
         {/* Our Clients Section */}
-        <div id='our-clients' className="our-clients-section">
+        <div id='our-clients' className="our-clients-section" data-theme="light">
           <h3>{t('aboutUs.our-clients')}</h3>
           <div className="clients-logos">
             

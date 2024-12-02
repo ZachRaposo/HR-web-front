@@ -36,13 +36,6 @@
     color: #3b82f6; /* Highlight color */
     font-weight: bold;
   }
-  .navbar-scrolled {
-    color: black;
-  }
-  
-  .navbar-scrolled .navbar-links a {
-    color: black; /* Text changes to black */
-  }
 
   .language-selector {
     position: relative;
@@ -84,3 +77,21 @@
   .language-selector:hover .language-dropdown {
     display: block;
   }
+  .navbar.light .nav-link {
+    color: black;
+  }
+  
+  /* Dark theme */
+  .navbar.dark .nav-link {
+    color: white;
+  }
+.navbar.light .nav-link:hover,
+.navbar.light .nav-link:active {
+  color: #2f85f0; /* Or any hover color you prefer */
+
+}
+
+.navbar.dark .nav-link:hover,
+.navbar.dark .nav-link:active {
+  color: #ff6b6b; /* Consistent hover color */
+}
