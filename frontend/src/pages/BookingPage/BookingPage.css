@@ -1,6 +1,7 @@
 .booking-page {
     width: 100vw;
     height: 100vh;
+    padding-top: 4rem;
   }
   .booking-page h1{
     text-align: center;

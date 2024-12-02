@@ -80,6 +80,9 @@
   .navbar.light .nav-link {
     color: black;
   }
+  .navbar.light .language-button {
+    color: black;
+  }
   
   /* Dark theme */
   .navbar.dark .nav-link {
