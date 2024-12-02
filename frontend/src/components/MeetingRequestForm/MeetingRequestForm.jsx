@@ -1,7 +1,6 @@
 import React, { useState } from 'react';
 import DatePicker from 'react-datepicker';
 import 'react-datepicker/dist/react-datepicker.css';
-import emailjs from 'emailjs-com';
 import './MeetingRequestForm.css';
 import { useTranslation } from 'react-i18next';
 
@@ -20,21 +19,18 @@ const MeetingRequestForm = () => {
       meeting_date: selectedDate.toString(),
     };
 
-    emailjs
-      .send(
-        'YOUR_SERVICE_ID',
-        'YOUR_TEMPLATE_ID',
-        templateParams,
-        'YOUR_USER_ID'
-      )
-      .then(
-        (response) => {
-          alert('Meeting request sent successfully!');
-        },
-        (error) => {
-          alert('Failed to send meeting request.');
-        }
-      );
+    fetch('http://localhost:3000/send-meeting-request', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        email: email,                 // User's email from form input
+        description: description,     // Meeting description
+        date: selectedDate.toString(),// Selected date from calendar input
+      }),
+    })
+      .then((response) => response.text())  // Convert response to text
+      .then((data) => alert(data))          // Alert success message
+      .catch(() => alert('Error sending request')); // Handle errors
 
     setEmail('');
     setDescription('');
